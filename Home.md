@@ -1,7 +1,7 @@
 This Was Originally A Reference During The Development of Trivia Beta64 Party V5.
 This has been available in the discord for the mod with it being a purely archival state as of 5/21/2024, but is now being uploaded here.
 
-## TriviaDeath2 SWF Documentation |
+## Trivia Beta64 Party // Trivia Murder Party 2 // TriviaDeath2 SWF Documentation
 
 - TRIVIADEATH2 // Root Folder
  - TriviaDeath2.swf - Code for Game / "Glue" - be cautious in adding new code as the code's very fragile
